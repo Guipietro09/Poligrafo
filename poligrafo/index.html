@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Teste do Polígrafo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Sistema de Teste do Polígrafo</h1>
+
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Investigação" class="logo">
+
+        <form id="questionario">
+
+            <div class="pergunta">
+                <p>1. Você conhecia a vítima?</p>
+                <label><input type="radio" name="q1" value="sim"> Sim</label>
+                <label><input type="radio" name="q1" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>2. Você esteve próximo ao local do crime?</p>
+                <label><input type="radio" name="q2" value="sim"> Sim</label>
+                <label><input type="radio" name="q2" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>3. Você teve contato com algum suspeito?</p>
+                <label><input type="radio" name="q3" value="sim"> Sim</label>
+                <label><input type="radio" name="q3" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>4. Você possui alguma relação com o ocorrido?</p>
+                <label><input type="radio" name="q4" value="sim"> Sim</label>
+                <label><input type="radio" name="q4" valu e="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+
+
+                <p>5. Você esteve com a vítima nas últimas 24 horas?</p>
+                <label><input type="radio" name="q5" value="sim"> Sim</label>
+                <label><input type="radio" name="q5" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>6. Você possui algum motivo para o crime?</p>
+                
+                <label><input type="radio" name="q6" value="sim"> Sim</label>
+                <label><input type="radio" name="q6" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>7. Você conhece a arma utilizada?</p>
+                <label><input type="radio" name="q7" value="sim"> Sim</label>
+                <label><input type="radio" name="q7" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>8. Você tentou esconder alguma informação?</p>
+                <label><input type="radio" name="q8" value="sim"> Sim</label>
+                <label><input type="radio" name="q8" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>9. Alguém pode confirmar seu paradeiro?</p>
+                <label><input type="radio" name="q9" value="sim"> Sim</label>
+                <label><input type="radio" name="q9" value="nao"> Não</label>
+            </div>
+
+            <div class="pergunta">
+                <p>10. Você participou do ocorrido?</p>
+                <label><input type="radio" name="q10" value="sim"> Sim</label>
+                <label><input type="radio" name="q10" value="nao"> Não</label>
+            </div>
+
+            <button type="button" onclick="analisar()">
+                Finalizar Teste
+            </button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
